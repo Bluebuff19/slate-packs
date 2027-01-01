@@ -15,15 +15,15 @@ Free character, place and prop packs for **Slate**.
 ## Cast packs (9)
 | Pack | What is inside |
 | --- | --- |
-| Everyday Pinoy Cast (2.5D) | 4 everyday Pinoy characters, with a bungalow, sari-sari store, jeepney, tricycle, sofa set and dining table. |
 | Blocky 3D Cast | 4 blocky 3D characters (streetwear lead, skater, builder and streamer), with an apartment, cafe, scooter, kitchen, bed and smartphone. |
-| Office Explainer Cast (3D) | 4 office characters for explainers and business stories, with a boardroom, sedan, desk, server rack, laptop and briefcase. |
-| Storybook Cast (3D) | 4 soft storybook characters (baker, botanist, reader and explorer), with a nipa stilt house, clinic, sofa, bed, study desk and aircon. |
-| Comic Hero Cast (3D, animated) | 4 comic-style characters with ready-made movements and facial expressions, with a condo, ambulance, desk, podcast mic and ring light. |
 | Simple 2D Cast | 4 simple 2D characters (narrator, executive, professor and street vendor) with expressions, plus a bungalow, sari-sari store, jeepney and classroom. |
 | Chunky Pinoy Cast (2D) | 4 bold 2D characters (neighborhood lead, breadwinner, auntie and rider) with expressions, plus a karinderya, market stall, tricycle and sofa. |
 | Pop Style Cast (2D) | 4 bright 2D characters (host, cafe owner, reporter and architect) with expressions, plus an office building, computer desk, cafe and scooter. |
 | Pinoy Family Cast (2.5D) | 6 family characters (dad, breadwinner, auntie, rider, lola and student) with expressions, plus a bungalow, sari-sari store, tricycle and dining table. |
+| Papel Cast (2D) | 6 cut-paper people (mom, lolo, teen, doctor, farmer and scammer) with expressions. |
+| Everyday Flat Cast (2D) | 6 clean flat people (mom, lolo, teen, doctor, farmer and scammer) with expressions. |
+| Tin Folk Cast (3D, animated) | 6 painted tin-toy people (mom, lolo, girl, nurse, guard and scammer) with movements and expressions. |
+| Everyday People Cast (3D, animated) | 6 everyday people (mom, lolo, girl, nurse, guard and scammer) with movements and expressions. |
 
 ## Places, vehicles, furniture and props (8)
 | Pack | What is inside |
