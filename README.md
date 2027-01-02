@@ -12,7 +12,7 @@ Free character, place and prop packs for **Slate**.
    ```
 3. Check for updates and install any pack with one click.
 
-## Cast packs (9)
+## Cast packs (8)
 | Pack | What is inside |
 | --- | --- |
 | Blocky 3D Cast | 4 blocky 3D characters (streetwear lead, skater, builder and streamer), with an apartment, cafe, scooter, kitchen, bed and smartphone. |
@@ -20,10 +20,9 @@ Free character, place and prop packs for **Slate**.
 | Chunky Pinoy Cast (2D) | 4 bold 2D characters (neighborhood lead, breadwinner, auntie and rider) with expressions, plus a karinderya, market stall, tricycle and sofa. |
 | Pop Style Cast (2D) | 4 bright 2D characters (host, cafe owner, reporter and architect) with expressions, plus an office building, computer desk, cafe and scooter. |
 | Pinoy Family Cast (2.5D) | 6 family characters (dad, breadwinner, auntie, rider, lola and student) with expressions, plus a bungalow, sari-sari store, tricycle and dining table. |
-| Papel Cast (2D) | 6 cut-paper people (mom, lolo, teen, doctor, farmer and scammer) with expressions. |
+| Papel Cast (2D) | 14 cut-paper people (mom, lolo, lola, boy, teen, doctor, farmer, scammer, police officer, boss, tanod, teacher, OFW and vendor) with expressions. |
 | Everyday Flat Cast (2D) | 6 clean flat people (mom, lolo, teen, doctor, farmer and scammer) with expressions. |
-| Tin Folk Cast (3D, animated) | 6 painted tin-toy people (mom, lolo, girl, nurse, guard and scammer) with movements and expressions. |
-| Everyday People Cast (3D, animated) | 6 everyday people (mom, lolo, girl, nurse, guard and scammer) with movements and expressions. |
+| Everyday People Cast (3D, animated) | 14 everyday people (mom, lolo, lola, girl, boy, nurse, guard, scammer, police officer, boss, tanod, teacher, OFW and vendor) with movements and expressions. |
 
 ## Places, vehicles, furniture and props (8)
 | Pack | What is inside |
